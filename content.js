@@ -80,8 +80,12 @@ window.PORTFOLIO = {
       "image": "assets/unigate.webp",
       "alt": "Reported status completion is highest for onboarding and lower for later milestones, especially the visa stage.",
       "caption": "Each bar shows the share of 2025–2026 cases receiving full support that were marked complete among cases with a known status for that milestone.",
-      "files": [],
-      "run": "The source spreadsheets, analysis notebook, and full report contain internal admissions records. This public case study presents the workflow and aggregate findings."
+      "files": [
+        ["Public analysis notebook (.ipynb)", "materials/unigate/UNIGATE_Public_Analysis.ipynb"],
+        ["Aggregate stage data (.csv)", "materials/unigate/UNIGATE_Stage_Summary.csv"],
+        ["Public report (.pdf)", "materials/unigate/UNIGATE_Public_Report.pdf"]
+      ],
+      "run": "Save the notebook and aggregate CSV in the same folder. Run the notebook with Python 3 and Matplotlib to reproduce the stage summary and chart."
     },
     {
       "id": "football",
