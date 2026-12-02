@@ -1,1 +1,0 @@
-# akniyetbaubek.github.io
